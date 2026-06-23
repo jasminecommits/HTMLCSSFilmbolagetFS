@@ -1,0 +1,97 @@
+body {
+  background-color: #773437;
+}
+
+img {
+    width: 1200px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title {
+    text-align: center;
+}
+
+.content {
+  width: 65%;
+  margin: 0 auto;
+}
+
+.synopsis_container,
+.details_container {
+  width: 100%;   /* fyller wrappern, så kanterna alltid matchar */
+  font-family: 'Inter', sans-serif;
+}
+
+.synopsis {
+    text-align: left;
+    color: #e9e8e8;
+    font-size: 22px;
+}
+
+.details_container {
+    background-color: #fdf7208a;
+    border-radius: 10px;
+    padding: 5px;
+    margin-top: 30px;
+}
+.details {
+    text-align: left;
+    margin: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+dt {
+  font-weight: bold;
+  display: inline-block;
+}
+
+dd {
+  display: inline;
+  margin: 0;
+}
+
+dd::after {
+  content: "";
+  display: block;   /* bryter raden efter varje värde */
+}
+
+.trailer {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.trailer iframe {
+  border: 0;
+   width: 950px;
+  height: 534px;
+}
+
+.press {
+    font-family: 'Inter', sans-serif;
+    text-align: center;
+    font-size: 18px;
+}
+li {
+    display: inline-block;
+    margin: 30px 30px;
+    text-align: center;
+}
+
+a:link {
+  color: #c6e5fcd1;
+}
+
+a:visited {
+  color: #f5e88e;
+}
+
+footer {
+    background-color: #fdf7208a;
+    height: 50px;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Inter', sans-serif;
+}
